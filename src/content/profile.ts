@@ -14,7 +14,7 @@ export const PROFILE = {
   education: {
     school: "Delhi Technological University",
     degree: "B.Tech — Electrical Engineering",
-    detail: "2024 – 2028 · CGPA 8.5 / 10",
+    detail: "2024 – 2028 · CGPA 7.3 / 10",
   },
   basedIn: {
     city: "Delhi, India",
@@ -29,7 +29,7 @@ export const PROFILE = {
   status: [
     { big: "GSoC 2026", small: "Open-source @ Jitsi" },
     { big: "SIH 2025", small: "National Winner · Govt. of India" },
-    { big: "DTU · EE '28", small: "B.Tech · CGPA 8.5 / 10" },
+    { big: "DTU · EE '28", small: "B.Tech · CGPA 7.3 / 10" },
   ],
   marquee: [
     "Real-time systems",
